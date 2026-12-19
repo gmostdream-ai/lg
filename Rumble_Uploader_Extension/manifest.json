@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Rumble 视频批量发布助手 (LogicRoomX)",
+  "version": "0.1.0",
+  "description": "读取 videos_master.csv，匹配本地 MP4/JPG，填写 Rumble 视频信息并按 Asia/Shanghai 时间预约。",
+  "message_serialization": "structured_clone",
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://rumble.com/*",
+    "https://www.rumble.com/*"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "Rumble 视频批量发布助手"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://rumble.com/upload.php*",
+        "https://www.rumble.com/upload.php*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}
