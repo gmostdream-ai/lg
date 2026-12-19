@@ -1,0 +1,33 @@
+﻿TPT 商品盘点报告
+盘点时间：2026-12-19 15:17:34
+商品 ZIP 根目录：E:\亚马逊\产品\05TPT教师\主程序 V3\TPT_PRODUCTS
+商品主图根目录：E:\亚马逊\产品\05TPT教师\图片\TPT主图\完成_1200
+JSON 根目录：E:\亚马逊\产品\05TPT教师\json
+输出 CSV：E:\亚马逊\产品\05TPT教师\TPT_products.csv
+
+JSON 文件：
+JSON：11-20.json | product_id=teen_numbers_11_20 | languages=8
+JSON：21-30.json | product_id=two_digit_math_21_30 | languages=8
+JSON：31-40.json | product_id=two_digit_math_31_40 | languages=8
+JSON：41-50.json | product_id=two_digit_math_41_50 | languages=8
+JSON：51-60.json | product_id=two_digit_math_51_60 | languages=8
+JSON：61-70.json | product_id=two_digit_math_61_70 | languages=8
+JSON：71-80.json | product_id=two_digit_math_71_80 | languages=8
+JSON：81-90.json | product_id=two_digit_math_81_90 | languages=8
+JSON：91-99.json | product_id=two_digit_math_91_99 | languages=8
+
+正式待发布记录：72 条（预期 72 条）
+其中素材检查可上传：72 条
+其中需要检查：0 条
+历史商品记录：8 条（预期 8 条，默认不进入发布队列）
+保留的额外手工记录：0 条
+
+需要检查的正式商品：
+无。所有 72 个正式商品的 JSON、ZIP 和 4 张图片均通过检查。
+
+重要说明：
+1. 本程序只按已指定的目录和命名规则读取，不扫描其他目录。
+2. 0-10 仅登记历史商品及其主图，不读取 ZIP，不作为本次待发布商品。
+3. 标题与 Description 不复制到 CSV；后续插件通过 metadata_json + language_code 读取 JSON。
+4. 重新运行时保留 tpt_status、tpt_url、published_at、last_error。
+5. 插件应只处理 tpt_status=待发布 且 asset_check=可上传 的记录。
