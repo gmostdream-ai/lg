@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rumble 批量发布助手</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 10px; background: #f6f8fa; color: #222; font-size: 12px; }
+    .box { background: #fff; border: 1px solid #e1e4e8; border-radius: 7px; padding: 9px 10px; margin-bottom: 8px; }
+    .row { display: flex; align-items: center; gap: 7px; margin-bottom: 7px; }
+    .row:last-child { margin-bottom: 0; }
+    input[type="number"] { width: 66px; padding: 5px 6px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 12px; }
+    .btn { width: 100%; padding: 8px 10px; border: none; border-radius: 5px; background: #75b82a; color: #102000; font-weight: 700; cursor: pointer; font-size: 12px; margin-bottom: 6px; }
+    .btn:last-child { margin-bottom: 0; }
+    .btn:disabled { background: #c7cbd1; color: #555; cursor: not-allowed; }
+    .btn-sec { background: #0879bd; color: #fff; }
+    .btn-gray { background: #6b7280; color: #fff; }
+    .btn-confirm { background: #16864b; color: #fff; }
+    .btn-warn { background: #a16207; color: #fff; }
+    .status-line { color: #555; line-height: 1.5; word-break: break-all; }
+    .notice { border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; line-height: 1.5; }
+    .notice.info { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
+    .notice.warn { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; }
+    .list-header { font-size: 11px; color: #666; margin: 2px 0 6px; padding: 0 2px; line-height: 1.5; }
+    .item { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #f59e0b; border-radius: 5px; padding: 7px 9px; margin-bottom: 6px; }
+    .item.done { border-left-color: #16a34a; background: #f0fdf4; }
+    .item.err { border-left-color: #dc2626; background: #fef2f2; }
+    .item-title { font-weight: 700; margin-bottom: 2px; }
+    .item-meta { color: #666; font-size: 11px; line-height: 1.4; word-break: break-word; }
+    .log { background: #111827; color: #e5e7eb; border-radius: 6px; padding: 8px; font-family: Consolas, monospace; font-size: 11px; max-height: 230px; overflow-y: auto; white-space: pre-wrap; word-break: break-word; }
+    .section-title { font-weight: 700; margin-bottom: 7px; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="notice info">
+    <strong>Rumble 视频批量发布助手 v0.1.0</strong><br>
+    读取 Rumble 四列：主分类、次分类、排期、发布状态。标题取 <code>s1video文案</code>，描述取 <code>tiktok视频描述</code>，标签取 <code>s1video话题标签</code>；商品链接保留在描述中。<br>
+    使用本地 MP4 与 1080×1920 JPG；预约时间按 Asia/Shanghai 逐分钟处理。
+  </div>
+
+  <div class="box">
+    <button class="btn" id="pickCsvBtn">1. 选择 videos_master.csv</button>
+    <div class="status-line" id="csvInfo">未选择 CSV</div>
+  </div>
+
+  <div class="box">
+    <button class="btn btn-sec" id="pickDirBtn">2. 选择主题素材上级目录</button>
+    <div class="status-line" id="dirInfo">未授权素材目录</div>
+  </div>
+
+
+  <div class="box">
+    <div class="row">
+      <span>本次最多处理：</span>
+      <input type="number" id="maxVideosInput" min="1" max="10" value="1" />
+      <button class="btn btn-sec" id="loadBatchBtn" style="margin:0;flex:1;" disabled>检查待发布</button>
+    </div>
+    <button class="btn" id="runBtn" disabled>▶ 开始自动发布</button>
+    <button class="btn btn-warn hidden" id="pauseBtn">⏸ 当前条完成后暂停</button>
+    <button class="btn btn-gray" id="reloadBtn" disabled>↻ 重新检查待发布</button>
+  </div>
+
+  <div class="box hidden" id="manualBox">
+    <div class="section-title">需要人工核验</div>
+    <div class="status-line" id="manualText"></div>
+    <div style="height:7px"></div>
+    <button class="btn btn-confirm" id="confirmSuccessBtn">我已确认 Rumble 后台预约成功，写回 CSV</button>
+    <button class="btn btn-gray" id="keepPendingBtn">未能确认，保持未排期并停止</button>
+  </div>
+
+  <div class="list-header" id="listHeader">尚未加载任务</div>
+  <div id="queueList"></div>
+
+  <div class="box">
+    <div class="row" style="justify-content:space-between;">
+      <div class="section-title" style="margin:0;">运行日志</div>
+      <button class="btn btn-sec" id="copyLogBtn" style="width:auto;margin:0;padding:5px 8px;">复制日志</button>
+    </div>
+    <div class="log" id="logBox">等待操作...</div>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
