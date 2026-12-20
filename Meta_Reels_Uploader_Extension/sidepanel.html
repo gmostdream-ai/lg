@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meta Reels 预约助手</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 10px; background: #f6f8fa; color: #222; font-size: 12px; }
+    .box { background: #fff; border: 1px solid #e1e4e8; border-radius: 7px; padding: 9px 10px; margin-bottom: 8px; }
+    .row { display: flex; align-items: center; gap: 7px; margin-bottom: 7px; }
+    .row:last-child { margin-bottom: 0; }
+    input[type="number"] { width: 66px; padding: 5px 6px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 12px; }
+    .btn { width: 100%; padding: 8px 10px; border: none; border-radius: 5px; background: #1877f2; color: #fff; font-weight: 700; cursor: pointer; font-size: 12px; margin-bottom: 6px; }
+    .btn:last-child { margin-bottom: 0; }
+    .btn:disabled { background: #c7cbd1; color: #555; cursor: not-allowed; }
+    .btn-sec { background: #0879bd; color: #fff; }
+    .btn-gray { background: #6b7280; color: #fff; }
+    .btn-confirm { background: #16864b; color: #fff; }
+    .btn-warn { background: #a16207; color: #fff; }
+    .status-line { color: #555; line-height: 1.5; word-break: break-all; }
+    .notice { border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; line-height: 1.5; }
+    .notice.info { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
+    .notice.warn { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; }
+    .list-header { font-size: 11px; color: #666; margin: 2px 0 6px; padding: 0 2px; line-height: 1.5; }
+    .item { background: #fff; border: 1px solid #e5e7eb; border-left: 4px solid #f59e0b; border-radius: 5px; padding: 7px 9px; margin-bottom: 6px; }
+    .item.done { border-left-color: #16a34a; background: #f0fdf4; }
+    .item-title { font-weight: 700; margin-bottom: 2px; }
+    .item-meta { color: #666; font-size: 11px; line-height: 1.4; word-break: break-word; }
+    .log { background: #111827; color: #e5e7eb; border-radius: 6px; padding: 8px; font-family: Consolas, monospace; font-size: 11px; max-height: 280px; overflow-y: auto; white-space: pre-wrap; word-break: break-word; }
+    .section-title { font-weight: 700; margin-bottom: 7px; }
+    .hidden { display: none !important; }
+    code { font-family: Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <div class="notice info">
+    <strong>Meta Reels 预约助手 v0.1.13</strong><br>
+    使用 CSV 的 <code>meta排期</code> 与 <code>meta发布状态</code>。描述完整使用 <code>tiktok视频描述</code>，包含开头第一句；标题不填写；固定使用 <code>剪映封面1080x1920素材jpg</code> 中的 JPG 自定义封面。<br>
+    首版每次只处理 1 条，排期提交后若无明确成功提示，会暂停等待人工核验，避免重复预约。
+  </div>
+
+  <div class="box">
+    <button class="btn" id="pickCsvBtn">1. 选择 videos_master.csv</button>
+    <div class="status-line" id="csvInfo">未选择 CSV</div>
+  </div>
+
+  <div class="box">
+    <button class="btn btn-sec" id="pickDirBtn">2. 选择主题素材上级目录</button>
+    <div class="status-line" id="dirInfo">未授权素材目录</div>
+  </div>
+
+  <div class="box">
+    <div class="row">
+      <span>本次处理：</span>
+      <input type="number" id="maxVideosInput" min="1" max="1" value="1" disabled />
+      <button class="btn btn-sec" id="loadBatchBtn" style="margin:0;flex:1;" disabled>检查下一条待预约</button>
+    </div>
+    <button class="btn" id="runBtn" disabled>▶ 开始自动预约 1 条</button>
+    <button class="btn btn-warn hidden" id="pauseBtn">⏸ 当前任务完成后暂停</button>
+    <button class="btn btn-gray" id="reloadBtn" disabled>↻ 重新检查</button>
+  </div>
+
+  <div class="box hidden" id="manualBox">
+    <div class="section-title">需要人工核验</div>
+    <div class="status-line" id="manualText"></div>
+    <div style="height:7px"></div>
+    <button class="btn btn-confirm" id="confirmSuccessBtn">我已在 Meta 后台确认预约成功，写回 CSV</button>
+    <button class="btn btn-gray" id="keepPendingBtn">未能确认，保持未排期并停止</button>
+  </div>
+
+  <div class="list-header" id="listHeader">尚未加载任务</div>
+  <div id="queueList"></div>
+
+  <div class="box">
+    <div class="row" style="justify-content:space-between;">
+      <div class="section-title" style="margin:0;">运行日志</div>
+      <button class="btn btn-sec" id="copyLogBtn" style="width:auto;margin:0;padding:5px 8px;">复制日志</button>
+    </div>
+    <div class="log" id="logBox">等待操作...</div>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

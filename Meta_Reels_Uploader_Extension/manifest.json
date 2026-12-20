@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Meta Reels 批量预约助手 (LogicRoomX)",
+  "version": "0.1.13",
+  "description": "读取 videos_master.csv，匹配本地 MP4/JPG，填写 Meta Reels 并预约 Facebook 与 Instagram。",
+  "message_serialization": "structured_clone",
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://business.facebook.com/*",
+    "https://www.facebook.com/*"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "Meta Reels 批量预约助手"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://business.facebook.com/*"
+      ],
+      "js": [
+        "page_bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://business.facebook.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}
