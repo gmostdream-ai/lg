@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "TPT 商品批量上传助手（LogicRoomX）",
+  "version": "0.2.7",
+  "description": "支持多语言 Tags、11–20 CCSS 修正及单个 ZIP 文件输入测试；不提交商品。",
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "clipboardWrite",
+    "debugger"
+  ],
+  "host_permissions": [
+    "https://www.teacherspayteachers.com/*",
+    "https://teacherspayteachers.com/*"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "TPT 商品批量上传助手"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.teacherspayteachers.com/My-Products/*",
+        "https://teacherspayteachers.com/My-Products/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ]
+}
