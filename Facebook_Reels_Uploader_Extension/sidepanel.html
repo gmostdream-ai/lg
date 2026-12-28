@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Facebook Reels 预约助手</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; padding: 10px; background: #f6f8fa; color: #222; font-size: 12px; }
+    .box { background: #fff; border: 1px solid #e1e4e8; border-radius: 7px; padding: 9px 10px; margin-bottom: 8px; }
+    .btn { width: 100%; padding: 8px 10px; border: 0; border-radius: 5px; background: #1877f2; color: #fff; font-weight: 700; cursor: pointer; font-size: 12px; margin-bottom: 6px; }
+    .btn:last-child { margin-bottom: 0; }
+    .btn:disabled { background: #c7cbd1; color: #555; cursor: not-allowed; }
+    .btn-sec { background: #0879bd; }
+    .btn-gray { background: #6b7280; }
+    .btn-confirm { background: #16864b; }
+    .btn-warn { background: #a16207; }
+    .status { color: #555; line-height: 1.5; word-break: break-word; }
+    .notice { border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; line-height: 1.5; }
+    .notice.info { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
+    .notice.warn { background: #fff7ed; border: 1px solid #fed7aa; color: #9a3412; }
+    .item { border-left: 4px solid #f59e0b; padding: 7px 9px; background: #fff; border-radius: 5px; border: 1px solid #e5e7eb; border-left-width: 4px; line-height: 1.5; word-break: break-word; }
+    .item-title { font-weight: 700; margin-bottom: 4px; }
+    .item-meta { color: #666; font-size: 11px; }
+    .log { background: #111827; color: #e5e7eb; border-radius: 6px; padding: 8px; font-family: Consolas, monospace; font-size: 11px; max-height: 300px; overflow-y: auto; white-space: pre-wrap; word-break: break-word; }
+    .heading { font-weight: 700; margin-bottom: 7px; }
+    .hidden { display: none !important; }
+    code { font-family: Consolas, monospace; }
+  </style>
+</head>
+<body>
+  <div class="notice info">
+    <strong>Facebook Reels 独立预约助手 v0.1.4</strong><br>
+    仅使用 Facebook 原生 Reels 创建弹窗。读取 <code>meta排期</code>、<code>tiktok视频描述</code>、<code>tiktok本地标识</code>；预约成功后只写入独立列 <code>facebook发布状态</code>，不改动其他平台状态。
+  </div>
+  <div class="notice warn">
+    首版一次只处理 1 条。请先在 Facebook 打开 Reels 创建弹窗，并确认当前身份是 ZBookHub 公共主页。不要同时运行旧的 Meta 合并发布插件。仅根据 facebook发布状态排除已完成记录，不修改其他平台状态。
+  </div>
+  <div class="box">
+    <button class="btn" id="pickCsvBtn">1. 选择 videos_master.csv</button>
+    <div class="status" id="csvInfo">未选择 CSV</div>
+  </div>
+  <div class="box">
+    <button class="btn btn-sec" id="pickDirBtn">2. 选择主题素材上级目录</button>
+    <div class="status" id="dirInfo">未授权素材目录</div>
+  </div>
+  <div class="box">
+    <button class="btn btn-sec" id="checkBtn" disabled>3. 检查下一条 Facebook 待预约记录</button>
+    <div class="status" id="candidateInfo">尚未检查记录</div>
+    <div style="height:8px"></div>
+    <button class="btn" id="runBtn" disabled>▶ 开始预约当前 1 条</button>
+    <button class="btn btn-gray" id="reloadBtn" disabled>↻ 重新检查</button>
+  </div>
+  <div class="box hidden" id="manualBox">
+    <div class="heading">需要人工核验</div>
+    <div class="status" id="manualText"></div>
+    <div style="height:8px"></div>
+    <button class="btn btn-confirm" id="confirmBtn">我已在 Facebook 计划内容中确认预约成功，写回 CSV</button>
+    <button class="btn btn-gray" id="keepBtn">未能确认，保持未排期并停止</button>
+  </div>
+  <div class="box">
+    <div class="heading">本次任务</div>
+    <div id="itemBox" class="item">尚未加载任务</div>
+  </div>
+  <div class="box">
+    <div class="heading">运行日志</div>
+    <button class="btn btn-sec" id="copyBtn">复制日志</button>
+    <div class="log" id="logBox">等待操作...</div>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
