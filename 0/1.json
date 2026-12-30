@@ -1,0 +1,3906 @@
+{
+  "probe": "Facebook Reels schedule success monitor",
+  "version": "1.0.1",
+  "status": "finished",
+  "startedAt": 1798601404981,
+  "deadlineAt": 1798601464981,
+  "exported": true,
+  "initialPage": {
+    "url": "https://www.facebook.com/",
+    "pathname": "/",
+    "title": "Facebook",
+    "readyState": "complete",
+    "referrer": "",
+    "navigationType": "reload",
+    "timestamp": "2026-12-30T03:30:04.981Z"
+  },
+  "clickedButton": {
+    "text": "定时",
+    "ariaLabel": "定时",
+    "matchedLabel": "定时",
+    "role": "button",
+    "tag": "DIV",
+    "isTrusted": false,
+    "eventType": "click",
+    "outerHTML": "<div aria-label=\"定时\" class=\"x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x1a2a7pz x9f619 x3nfvp2 xdt5ytf xl56j7k x1n2onr6 xh8yej3\" role=\"button\" tabindex=\"0\"><div role=\"none\" class=\"x1ja2u2z x78zum5 x2lah0s x1n2onr6 xl56j7k x6s0dn4 xozqiw3 x1q0g3np x14ldlfn x1b1wa69 xws8118 x5fzff1 x972fbf x10w94by x1qhh985 x14e42zd x9f619 xpdmqnj x1g0dm76 xtvsq51 x1fq8qgq\"><div class=\"html-div xdj266r xat24cr xexx8yu xyri2b x18d9i69 x1c1uobl x6s0dn4 x78zum5 xl56j7k x14ayic xwyz465 x1n2onr6 x1e0frkt x1vjfegm\"><div role=\"none\" class=\"x9f619 x1n2onr6 x1ja2u2z x193iq5w xeuugli x6s0dn4 x78zum5 x2lah0s xsqbvy7 xb9jzoj\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x1lkfr7t x1lbecb7 x1s688f xtk6v10\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft x1j85h84\">定时</span></span></div></div><div class=\"x1ey2m1c xtijo5x x1o0tod xg01cxk x47corl x10l6tqk x13vifvy x1ebt8du x19991ni x1dhq9h x1fmog5m xu25z0z x140muxe xo1y3bh\" role=\"none\" data-visualcompletion=\"ignore\"></div></div></div>"
+  },
+  "events": [
+    {
+      "type": "final-schedule-button-click",
+      "timestamp": "2026-12-30T03:30:04.982Z",
+      "elapsedMs": 1,
+      "page": "https://www.facebook.com/",
+      "button": {
+        "text": "定时",
+        "ariaLabel": "定时",
+        "matchedLabel": "定时",
+        "role": "button",
+        "tag": "DIV",
+        "isTrusted": false,
+        "eventType": "click",
+        "outerHTML": "<div aria-label=\"定时\" class=\"x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x1ypdohk x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1fmog5m xu25z0z x140muxe xo1y3bh x87ps6o x1lku1pv x1a2a7pz x9f619 x3nfvp2 xdt5ytf xl56j7k x1n2onr6 xh8yej3\" role=\"button\" tabindex=\"0\"><div role=\"none\" class=\"x1ja2u2z x78zum5 x2lah0s x1n2onr6 xl56j7k x6s0dn4 xozqiw3 x1q0g3np x14ldlfn x1b1wa69 xws8118 x5fzff1 x972fbf x10w94by x1qhh985 x14e42zd x9f619 xpdmqnj x1g0dm76 xtvsq51 x1fq8qgq\"><div class=\"html-div xdj266r xat24cr xexx8yu xyri2b x18d9i69 x1c1uobl x6s0dn4 x78zum5 xl56j7k x14ayic xwyz465 x1n2onr6 x1e0frkt x1vjfegm\"><div role=\"none\" class=\"x9f619 x1n2onr6 x1ja2u2z x193iq5w xeuugli x6s0dn4 x78zum5 x2lah0s xsqbvy7 xb9jzoj\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x1lkfr7t x1lbecb7 x1s688f xtk6v10\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft x1j85h84\">定时</span></span></div></div><div class=\"x1ey2m1c xtijo5x x1o0tod xg01cxk x47corl x10l6tqk x13vifvy x1ebt8du x19991ni x1dhq9h x1fmog5m xu25z0z x140muxe xo1y3bh\" role=\"none\" data-visualcompletion=\"ignore\"></div></div></div>"
+      }
+    },
+    {
+      "type": "monitor-started",
+      "timestamp": "2026-12-30T03:30:04.982Z",
+      "elapsedMs": 1,
+      "page": "https://www.facebook.com/",
+      "pageInfo": {
+        "url": "https://www.facebook.com/",
+        "pathname": "/",
+        "title": "Facebook",
+        "readyState": "complete",
+        "referrer": "",
+        "navigationType": "reload",
+        "timestamp": "2026-12-30T03:30:04.982Z"
+      },
+      "monitorDurationMs": 60000
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:05.012Z",
+      "elapsedMs": 31,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:node",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:05.461Z",
+      "elapsedMs": 480,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:05.953Z",
+      "elapsedMs": 972,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:06.462Z",
+      "elapsedMs": 1481,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:06.954Z",
+      "elapsedMs": 1973,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:07.470Z",
+      "elapsedMs": 2489,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:07.958Z",
+      "elapsedMs": 2977,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:08.453Z",
+      "elapsedMs": 3472,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:08.953Z",
+      "elapsedMs": 3972,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:09.456Z",
+      "elapsedMs": 4475,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 558,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:09.953Z",
+      "elapsedMs": 4972,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 720,
+            "y": 578,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.339Z",
+      "elapsedMs": 5358,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-removed:descendant",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "正在定时",
+        "visibility": {
+          "visible": false,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "position": ""
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">正在定时</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.339Z",
+      "elapsedMs": 5358,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:node",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.372Z",
+      "elapsedMs": 5391,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:node",
+      "notice": {
+        "tag": "DIV",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x9f619 x1n2onr6 x1ja2u2z __fb-dark-mode x6s0dn4 x1wkzo03 xlnzwam xuc4ihs xm9qwu6 x38i1re x1ghonvh x1c2sbsd x8tb1rc x609f4j xhf2mca xaau5u0 x13y0ya8 xv6865q xmqxc35 x1a32di2 x21fg80 xyi7q43 xi1c1fh x78zum5 x2lah0s x1cs6qxi x1hqenl9 x192rfv7 x13jxccy x1rcnc7e x1e7pf15 xh8yej3",
+        "text": "你的帖子已预设发布时间。 浏览",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 45,
+            "y": 1321,
+            "width": 232,
+            "height": 54
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<div aria-labelledby=\"_r_79_\" class=\"x9f619 x1n2onr6 x1ja2u2z __fb-dark-mode x6s0dn4 x1wkzo03 xlnzwam xuc4ihs xm9qwu6 x38i1re x1ghonvh x1c2sbsd x8tb1rc x609f4j xhf2mca xaau5u0 x13y0ya8 xv6865q xmqxc35 x1a32di2 x21fg80 xyi7q43 xi1c1fh x78zum5 x2lah0s x1cs6qxi x1hqenl9 x192rfv7 x13jxccy x1rcnc7e x1e7pf15 xh8yej3\"><div class=\"x9f619 x1n2onr6 x1ja2u2z xh8yej3 x6s0dn4 x78zum5 x1q0g3np x1iyjqo2\"><div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t x1iyjqo2\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xo1l8bm xzsf02u\" dir=\"auto\" id=\"_r_79_\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6\" style=\"-webkit-box-orient: vertical; -webkit-line-clamp: 4; display: -webkit-box;\">你的帖子已预设发布时间。</span></span></div><div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t\"><div class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x1lku1pv x1a2a7pz xt0psk2 x1n2onr6 x87ps6o xdnwjd9 x1fey0fg\" role=\"button\" tabindex=\"0\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f x1fey0fg\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft\">浏览</span></span></div></div></div><div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t\"><div aria-label=\"关闭\" class=\"x1i10hfl xjqpnuy xc5r6h4 xqeqjp1 x1phu"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.373Z",
+      "elapsedMs": 5392,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "DIV",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x9f619 x1n2onr6 x1ja2u2z xh8yej3 x6s0dn4 x78zum5 x1q0g3np x1iyjqo2",
+        "text": "你的帖子已预设发布时间。 浏览",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 53,
+            "y": 1339,
+            "width": 187,
+            "height": 18
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<div class=\"x9f619 x1n2onr6 x1ja2u2z xh8yej3 x6s0dn4 x78zum5 x1q0g3np x1iyjqo2\"><div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t x1iyjqo2\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xo1l8bm xzsf02u\" dir=\"auto\" id=\"_r_79_\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6\" style=\"-webkit-box-orient: vertical; -webkit-line-clamp: 4; display: -webkit-box;\">你的帖子已预设发布时间。</span></span></div><div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t\"><div class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x1lku1pv x1a2a7pz xt0psk2 x1n2onr6 x87ps6o xdnwjd9 x1fey0fg\" role=\"button\" tabindex=\"0\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f x1fey0fg\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft\">浏览</span></span></div></div></div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.373Z",
+      "elapsedMs": 5392,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "DIV",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t x1iyjqo2",
+        "text": "你的帖子已预设发布时间。",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 53,
+            "y": 1339,
+            "width": 154,
+            "height": 18
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t x1iyjqo2\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xo1l8bm xzsf02u\" dir=\"auto\" id=\"_r_79_\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6\" style=\"-webkit-box-orient: vertical; -webkit-line-clamp: 4; display: -webkit-box;\">你的帖子已预设发布时间。</span></span></div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.373Z",
+      "elapsedMs": 5392,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "SPAN",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "_r_79_",
+        "className": "x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xo1l8bm xzsf02u",
+        "text": "你的帖子已预设发布时间。",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 58,
+            "y": 1344,
+            "width": 144,
+            "height": 9
+          },
+          "position": "static"
+        },
+        "outerHTML": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen xo1l8bm xzsf02u\" dir=\"auto\" id=\"_r_79_\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6\" style=\"-webkit-box-orient: vertical; -webkit-line-clamp: 4; display: -webkit-box;\">你的帖子已预设发布时间。</span></span>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.374Z",
+      "elapsedMs": 5393,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "SPAN",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x1lliihq x6ikm8r x10wlt62 x1n2onr6",
+        "text": "你的帖子已预设发布时间。",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 58,
+            "y": 1340,
+            "width": 144,
+            "height": 16
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6\" style=\"-webkit-box-orient: vertical; -webkit-line-clamp: 4; display: -webkit-box;\">你的帖子已预设发布时间。</span>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.374Z",
+      "elapsedMs": 5393,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "DIV",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t",
+        "text": "浏览",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 207,
+            "y": 1339,
+            "width": 34,
+            "height": 18
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<div class=\"x9f619 x1n2onr6 x1ja2u2z x78zum5 xdt5ytf x19yoh24 xa6w9w1 x7jv1k3 x6enp1t\"><div class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x1lku1pv x1a2a7pz xt0psk2 x1n2onr6 x87ps6o xdnwjd9 x1fey0fg\" role=\"button\" tabindex=\"0\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f x1fey0fg\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft\">浏览</span></span></div></div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.374Z",
+      "elapsedMs": 5393,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "DIV",
+        "role": "button",
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x1lku1pv x1a2a7pz xt0psk2 x1n2onr6 x87ps6o xdnwjd9 x1fey0fg",
+        "text": "浏览",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 211,
+            "y": 1344,
+            "width": 24,
+            "height": 9
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<div class=\"x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x1q0g3np x1lku1pv x1a2a7pz xt0psk2 x1n2onr6 x87ps6o xdnwjd9 x1fey0fg\" role=\"button\" tabindex=\"0\"><span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f x1fey0fg\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft\">浏览</span></span></div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.374Z",
+      "elapsedMs": 5393,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "SPAN",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f x1fey0fg",
+        "text": "浏览",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 211,
+            "y": 1340,
+            "width": 24,
+            "height": 16
+          },
+          "position": "static"
+        },
+        "outerHTML": "<span class=\"x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1lliihq x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x xudqn12 x3x7a5m x6prxxf xvq8zen x1s688f x1fey0fg\" dir=\"auto\"><span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft\">浏览</span></span>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.375Z",
+      "elapsedMs": 5394,
+      "page": "https://www.facebook.com/",
+      "source": "mutation-added:bottom-left",
+      "notice": {
+        "tag": "SPAN",
+        "role": null,
+        "ariaLabel": null,
+        "ariaLive": null,
+        "testId": null,
+        "id": "",
+        "className": "x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft",
+        "text": "浏览",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 211,
+            "y": 1340,
+            "width": 24,
+            "height": 16
+          },
+          "position": "relative"
+        },
+        "outerHTML": "<span class=\"x1lliihq x6ikm8r x10wlt62 x1n2onr6 xlyipyv xuxw1ft\">浏览</span>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:10.704Z",
+      "elapsedMs": 5723,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:11.210Z",
+      "elapsedMs": 6229,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:11.710Z",
+      "elapsedMs": 6729,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:12.203Z",
+      "elapsedMs": 7222,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:12.717Z",
+      "elapsedMs": 7736,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:13.206Z",
+      "elapsedMs": 8225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:13.706Z",
+      "elapsedMs": 8725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:14.216Z",
+      "elapsedMs": 9235,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:14.715Z",
+      "elapsedMs": 9734,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:15.214Z",
+      "elapsedMs": 10233,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:15.711Z",
+      "elapsedMs": 10730,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:16.210Z",
+      "elapsedMs": 11229,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:16.706Z",
+      "elapsedMs": 11725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:17.202Z",
+      "elapsedMs": 12221,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:17.716Z",
+      "elapsedMs": 12735,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:18.215Z",
+      "elapsedMs": 13234,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:18.713Z",
+      "elapsedMs": 13732,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:19.210Z",
+      "elapsedMs": 14229,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:19.707Z",
+      "elapsedMs": 14726,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:20.206Z",
+      "elapsedMs": 15225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:20.703Z",
+      "elapsedMs": 15722,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:21.216Z",
+      "elapsedMs": 16235,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:21.703Z",
+      "elapsedMs": 16722,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:22.204Z",
+      "elapsedMs": 17223,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:22.706Z",
+      "elapsedMs": 17725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:23.206Z",
+      "elapsedMs": 18225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:23.707Z",
+      "elapsedMs": 18726,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:24.205Z",
+      "elapsedMs": 19224,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:24.703Z",
+      "elapsedMs": 19722,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:25.203Z",
+      "elapsedMs": 20222,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:25.716Z",
+      "elapsedMs": 20735,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:26.215Z",
+      "elapsedMs": 21234,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:26.713Z",
+      "elapsedMs": 21732,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:27.209Z",
+      "elapsedMs": 22228,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:27.708Z",
+      "elapsedMs": 22727,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:28.206Z",
+      "elapsedMs": 23225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:28.703Z",
+      "elapsedMs": 23722,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:29.217Z",
+      "elapsedMs": 24236,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:29.715Z",
+      "elapsedMs": 24734,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:30.215Z",
+      "elapsedMs": 25234,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:30.703Z",
+      "elapsedMs": 25722,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:31.215Z",
+      "elapsedMs": 26234,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:31.708Z",
+      "elapsedMs": 26727,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:32.215Z",
+      "elapsedMs": 27234,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:32.702Z",
+      "elapsedMs": 27721,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:33.204Z",
+      "elapsedMs": 28223,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:33.706Z",
+      "elapsedMs": 28725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:34.210Z",
+      "elapsedMs": 29229,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:34.708Z",
+      "elapsedMs": 29727,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:35.209Z",
+      "elapsedMs": 30228,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:35.711Z",
+      "elapsedMs": 30730,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:36.211Z",
+      "elapsedMs": 31230,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:36.711Z",
+      "elapsedMs": 31730,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:37.206Z",
+      "elapsedMs": 32225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:37.705Z",
+      "elapsedMs": 32724,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:38.206Z",
+      "elapsedMs": 33225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:38.719Z",
+      "elapsedMs": 33738,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:39.215Z",
+      "elapsedMs": 34234,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:39.720Z",
+      "elapsedMs": 34739,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:40.216Z",
+      "elapsedMs": 35235,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:40.715Z",
+      "elapsedMs": 35734,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:41.217Z",
+      "elapsedMs": 36236,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:41.716Z",
+      "elapsedMs": 36735,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:42.218Z",
+      "elapsedMs": 37237,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:42.716Z",
+      "elapsedMs": 37735,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:43.213Z",
+      "elapsedMs": 38232,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:43.713Z",
+      "elapsedMs": 38732,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:44.210Z",
+      "elapsedMs": 39229,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:44.710Z",
+      "elapsedMs": 39729,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:45.207Z",
+      "elapsedMs": 40226,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:45.709Z",
+      "elapsedMs": 40728,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:46.207Z",
+      "elapsedMs": 41226,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:46.706Z",
+      "elapsedMs": 41725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:47.206Z",
+      "elapsedMs": 42225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:47.705Z",
+      "elapsedMs": 42724,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:48.206Z",
+      "elapsedMs": 43225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:48.704Z",
+      "elapsedMs": 43723,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:49.204Z",
+      "elapsedMs": 44223,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:49.717Z",
+      "elapsedMs": 44736,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:50.202Z",
+      "elapsedMs": 45221,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:50.702Z",
+      "elapsedMs": 45721,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:51.220Z",
+      "elapsedMs": 46239,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:51.713Z",
+      "elapsedMs": 46732,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:52.212Z",
+      "elapsedMs": 47231,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:52.711Z",
+      "elapsedMs": 47730,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:53.213Z",
+      "elapsedMs": 48232,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:53.715Z",
+      "elapsedMs": 48734,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:54.202Z",
+      "elapsedMs": 49221,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:54.716Z",
+      "elapsedMs": 49735,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:55.216Z",
+      "elapsedMs": 50235,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:55.716Z",
+      "elapsedMs": 50735,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:56.214Z",
+      "elapsedMs": 51233,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:56.713Z",
+      "elapsedMs": 51732,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:57.211Z",
+      "elapsedMs": 52230,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:57.709Z",
+      "elapsedMs": 52728,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:58.203Z",
+      "elapsedMs": 53222,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:58.711Z",
+      "elapsedMs": 53730,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:59.211Z",
+      "elapsedMs": 54230,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:30:59.710Z",
+      "elapsedMs": 54729,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:00.211Z",
+      "elapsedMs": 55230,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:00.706Z",
+      "elapsedMs": 55725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:01.208Z",
+      "elapsedMs": 56227,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:01.706Z",
+      "elapsedMs": 56725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:02.209Z",
+      "elapsedMs": 57228,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:02.709Z",
+      "elapsedMs": 57728,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:03.209Z",
+      "elapsedMs": 58228,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:03.706Z",
+      "elapsedMs": 58725,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:04.206Z",
+      "elapsedMs": 59225,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:04.704Z",
+      "elapsedMs": 59723,
+      "page": "https://www.facebook.com/",
+      "source": "periodic-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "notice-candidate",
+      "timestamp": "2026-12-30T03:31:05.093Z",
+      "elapsedMs": 60112,
+      "page": "https://www.facebook.com/",
+      "source": "final-sample",
+      "notice": {
+        "tag": "DIV",
+        "role": "alert",
+        "ariaLabel": null,
+        "ariaLive": "polite",
+        "testId": null,
+        "id": "",
+        "className": "html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s",
+        "text": "你的帖子已成功分享给EVERYONE",
+        "visibility": {
+          "visible": true,
+          "rect": {
+            "x": 0,
+            "y": 2088,
+            "width": 1,
+            "height": 1
+          },
+          "position": "absolute"
+        },
+        "outerHTML": "<div aria-atomic=\"true\" aria-live=\"polite\" data-visualcompletion=\"ignore\" role=\"alert\" class=\"html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl xzpqnlu x1hyvwdk xjm9jq1 x6ikm8r x10wlt62 x10l6tqk x87ps6o x1i1rx1s\">你的帖子已成功分享给EVERYONE</div>"
+      },
+      "successWordsMatched": false
+    },
+    {
+      "type": "monitor-finished",
+      "timestamp": "2026-12-30T03:31:05.094Z",
+      "elapsedMs": 60113,
+      "page": "https://www.facebook.com/",
+      "reason": "60 秒监控窗口结束",
+      "finalPageInfo": {
+        "url": "https://www.facebook.com/",
+        "pathname": "/",
+        "title": "Facebook",
+        "readyState": "complete",
+        "referrer": "",
+        "navigationType": "reload",
+        "timestamp": "2026-12-30T03:31:05.094Z"
+      }
+    }
+  ],
+  "finishedAt": "2026-12-30T03:31:05.095Z"
+}
