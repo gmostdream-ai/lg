@@ -1,0 +1,3174 @@
+{
+  "probe": "Threads extension read-only probe",
+  "capturedAt": "2026-12-31T13:10:36.190Z",
+  "executionWorld": "top",
+  "page": {
+    "href": "https://www.threads.com/?hl=en",
+    "origin": "https://www.threads.com",
+    "hostname": "www.threads.com",
+    "title": "Home • Threads",
+    "readyState": "complete",
+    "documentLang": "en",
+    "navigatorLanguage": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "viewport": {
+      "width": 800,
+      "height": 1158,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "bodyText": "For you\nWhat’s new?\nPost\n_sumit.jha\n1d\nCan I ask a DUMB tech question?\nMy phone charger is 65W. My laptop charger is also 65W.\nSo why does my phone charge in 30 minutes but my laptop takes 2 hours?\n2.8K\n376\n18\n22\nlaughingwildllama\n1d\nThere is no such thing as “dumb tech question”. But wow….\n1.6K\n8\n6\neternally_even_evan\nCFB Threads\n1d\nIf you’re not gonna be a blue blood program, you don’t have to care about the “prestige” of college football and are therefore able to have a little fun, a little whimsy, a little silly.\nClemson thinks they’re a blue blood program. Oklahoma State knows it’s not. Guess who won, looked good doing it, and had way more fun?\nessentiallyebonee\nCFB Threads\n1d\nHere’s the Pop-Tarts Snackrifice for those who are looking for it! 🙌🏾 🔥\nIt would’ve been cool if this had been included on the regular ESPN broadcast as well. ☕️😉\nespn\n1.5K\n47\n69\n105\n340\n7\n7\n3\njaseidl\n1d\nThis! Oklahoma State had a blast. Their players and fans had so much fun. Their mascot leaned into the whimsy all week. I didn't even know they were playing Clemson in this bowl until two days ago. Whimsy and sprinkles are for WINNERS.\n338\n3\n2\nw.wooody\n20h\n受不了了 来AI痛城了  \nTranslate\n2K\n63\n14\n148\nmilesabovetech\n15h\nAs a creator, at what point did you realize you made it?\n328\n137\n5\n4\nedgarwilliams49\n1h\nThe morning sky at St. John’s, Newfoundland, Canada on New Year’s Eve 2026.  \nTranslate\n37\n1\n2\nfeliciaters\n7h\nCame for the building, left with a whole experience\n📍Shanghai Greenhouse Expo Park by DMAA  \nTranslate\n3.4K\n15\n199\n844\naqbitchi\n澳門🇲🇴\n11h\n六福同周大福隔籬開間周六福係咩神操作？\n1.7K\n107\n26\n682\nthe_real_bob_douglas\n1h\nWatching the last sunset of 2026.  \nTranslate\nerin_rose_e\n11h\nThe walk around the neighborhood today ❄️💙  \nTranslate\n1.6K\n58\n34\n32\nforbes\n18h\nSpaceX Engineers Caught Secretly Training Grok "
+  },
+  "extensionRuntime": {
+    "available": false,
+    "id": null,
+    "manifest": null
+  },
+  "pageBridge": {
+    "inputClickLooksPatched": true,
+    "inputClickFunctionStart": "function (...args) {\n    if (consume(this, 'click')) return undefined;\n    return oldClick.apply(this, args);\n  }",
+    "showPickerLooksPatched": true,
+    "showPickerFunctionStart": "function (...args) {\n      if (consume(this, 'showPicker')) return undefined;\n      return oldPicker.apply(this, args);\n    }"
+  },
+  "dom": {
+    "visibleDialogs": 1,
+    "visibleEditors": 1,
+    "composerDialogs": 1,
+    "editors": [
+      {
+        "ariaLabel": "Empty text field. Type to compose a new post.",
+        "ariaPlaceholder": "What’s new?",
+        "text": "",
+        "isContentEditable": true,
+        "rect": {
+          "x": 156,
+          "y": 535,
+          "w": 522,
+          "h": 21
+        }
+      }
+    ],
+    "fileInputs": [
+      {
+        "accept": "image/avif,image/jpeg,image/png,image/webp,video/mp4,video/quicktime,video/webm",
+        "multiple": true,
+        "filesCount": 0,
+        "connected": true
+      }
+    ],
+    "visibleNewThreadCandidates": [
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "",
+        "ariaLabel": "New thread",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 19,
+          "y": 1071,
+          "w": 40,
+          "h": 40
+        }
+      }
+    ],
+    "visibleControls": [
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Threads",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/",
+        "rect": {
+          "x": 22,
+          "y": 25,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Threads",
+        "ariaLabel": "",
+        "title": "Threads",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 22,
+          "y": 25,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Home",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/",
+        "rect": {
+          "x": 7,
+          "y": 83,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Home",
+        "ariaLabel": "",
+        "title": "Home",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 92,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Search",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/search",
+        "rect": {
+          "x": 7,
+          "y": 115,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Search",
+        "ariaLabel": "",
+        "title": "Search",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 124,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Notifications",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/activity",
+        "rect": {
+          "x": 7,
+          "y": 147,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Notifications",
+        "ariaLabel": "",
+        "title": "Notifications",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 156,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Profile",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@logicroomxpress",
+        "rect": {
+          "x": 7,
+          "y": 179,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Profile",
+        "ariaLabel": "",
+        "title": "Profile",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 188,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Insights",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/insights/",
+        "rect": {
+          "x": 7,
+          "y": 211,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Insights",
+        "ariaLabel": "",
+        "title": "Insights",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 220,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "",
+        "ariaLabel": "New thread",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 19,
+          "y": 1071,
+          "w": 40,
+          "h": 40
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "For you",
+        "ariaLabel": "Column title",
+        "title": "",
+        "disabled": false,
+        "href": "/for_you",
+        "rect": {
+          "x": 101,
+          "y": 22,
+          "w": 76,
+          "h": 25
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 656,
+          "y": 18,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 664,
+          "y": 26,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "div",
+        "role": "region",
+        "text": "What’s new? Post _sumit.jha 1d Can I ask a DUMB tech question? My phone charger is 65W. My laptop charger is also 65W. S",
+        "ariaLabel": "Column body",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 77,
+          "y": 72,
+          "w": 631,
+          "h": 8446
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@logicroomxpress",
+        "rect": {
+          "x": 102,
+          "y": 96,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "What’s new?",
+        "ariaLabel": "Empty text field. Type to compose a new post.",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 146,
+          "y": 96,
+          "w": 462,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Post",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 616,
+          "y": 96,
+          "w": 67,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 102,
+          "y": 165,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 124,
+          "y": 186,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "Follow",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 127,
+          "y": 189,
+          "w": 10,
+          "h": 10
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "_sumit.jha",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@_sumit.jha",
+        "rect": {
+          "x": 150,
+          "y": 161,
+          "w": 76,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@_sumit.jha/post/DhkYDUwCik1",
+        "rect": {
+          "x": 232,
+          "y": 163,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 5:53 PM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 232,
+          "y": 162,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 235,
+          "y": 163,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 162,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 162,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "2.8K",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 138,
+          "y": 295,
+          "w": 73,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 150,
+          "y": 304,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "376",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 207,
+          "y": 295,
+          "w": 69,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 219,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "18",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 272,
+          "y": 295,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 284,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "22",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 330,
+          "y": 295,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 342,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 387,
+          "y": 295,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 400,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 102,
+          "y": 343,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 124,
+          "y": 364,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "Follow",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 127,
+          "y": 367,
+          "w": 10,
+          "h": 10
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "laughingwildllama",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@laughingwildllama",
+        "rect": {
+          "x": 150,
+          "y": 339,
+          "w": 139,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@laughingwildllama/post/DhkmCSKkt7x",
+        "rect": {
+          "x": 295,
+          "y": 341,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 7:55 PM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 295,
+          "y": 340,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 298,
+          "y": 341,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 340,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 340,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "1.6K",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 138,
+          "y": 390,
+          "w": 73,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 150,
+          "y": 399,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "8",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 207,
+          "y": 390,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 219,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 257,
+          "y": 390,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 270,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "6",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 297,
+          "y": 390,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 309,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 347,
+          "y": 390,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 360,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 102,
+          "y": 451,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 124,
+          "y": 472,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "Follow",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 127,
+          "y": 475,
+          "w": 10,
+          "h": 10
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "eternally_even_evan",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@eternally_even_evan",
+        "rect": {
+          "x": 150,
+          "y": 447,
+          "w": 151,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "CFB Threads",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/search?q=cfbthreads&serp_type=tags&tag_id=18401009929013813",
+        "rect": {
+          "x": 323,
+          "y": 447,
+          "w": 109,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@eternally_even_evan/post/Dhkqhv1luOQ",
+        "rect": {
+          "x": 438,
+          "y": 449,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 8:34 PM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 438,
+          "y": 448,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 441,
+          "y": 449,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 448,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 448,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee",
+        "rect": {
+          "x": 167,
+          "y": 616,
+          "w": 22,
+          "h": 22
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "essentiallyebonee",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee",
+        "rect": {
+          "x": 197,
+          "y": 616,
+          "w": 134,
+          "h": 21
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Verified",
+        "ariaLabel": "",
+        "title": "Verified",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 335,
+          "y": 621,
+          "w": 12,
+          "h": 12
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "CFB Threads",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/search?q=cfbthreads&serp_type=tags&tag_id=18401009929013813",
+        "rect": {
+          "x": 369,
+          "y": 616,
+          "w": 109,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee/post/DhjqNS9nt7T",
+        "rect": {
+          "x": 485,
+          "y": 617,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 11:12 AM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 485,
+          "y": 616,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 488,
+          "y": 617,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Here’s the Pop-Tarts Snackrifice for those who are looking for it! 🙌🏾 🔥 It would’ve been cool if this had been includ",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee/post/DhjqNS9nt7T",
+        "rect": {
+          "x": 167,
+          "y": 642,
+          "w": 499,
+          "h": 94
+        }
+      },
+      {
+        "tag": "div",
+        "role": "group",
+        "text": "Audio is muted",
+        "ariaLabel": "Video player",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 167,
+          "y": 744,
+          "w": 344,
+          "h": 430
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Audio is muted",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 451,
+          "y": 1114,
+          "w": 60,
+          "h": 60
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Audio is muted",
+        "ariaLabel": "",
+        "title": "Audio is muted",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 475,
+          "y": 1138,
+          "w": 12,
+          "h": 12
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Instagram logo",
+        "ariaLabel": "",
+        "title": "Instagram logo",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 179,
+          "y": 757,
+          "w": 14,
+          "h": 14
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "1.5K",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 155,
+          "y": 1178,
+          "w": 73,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 167,
+          "y": 1186,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "47",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 224,
+          "y": 1178,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 236,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "69",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 282,
+          "y": 1178,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 294,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "105",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 339,
+          "y": 1178,
+          "w": 69,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 351,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 404,
+          "y": 1178,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 417,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "340",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 138,
+          "y": 1225,
+          "w": 70,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 150,
+          "y": 1233,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "7",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 204,
+          "y": 1225,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 216,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "7",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 253,
+          "y": 1225,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 265,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "3",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 303,
+          "y": 1225,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 315,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 352,
+          "y": 1225,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 365,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      }
+    ]
+  },
+  "resources": [],
+  "note": "只读取页面 DOM、运行环境和函数特征，不执行页面操作。"
+}
+
+
+
+
+
+
+{
+  "probe": "Threads extension read-only probe",
+  "capturedAt": "2026-12-31T13:11:31.010Z",
+  "executionWorld": "top",
+  "page": {
+    "href": "https://www.threads.com/?hl=en",
+    "origin": "https://www.threads.com",
+    "hostname": "www.threads.com",
+    "title": "Home • Threads",
+    "readyState": "complete",
+    "documentLang": "en",
+    "navigatorLanguage": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "viewport": {
+      "width": 800,
+      "height": 1158,
+      "scrollX": 0,
+      "scrollY": 0
+    },
+    "bodyText": "For you\nWhat’s new?\nPost\n_sumit.jha\n1d\nCan I ask a DUMB tech question?\nMy phone charger is 65W. My laptop charger is also 65W.\nSo why does my phone charge in 30 minutes but my laptop takes 2 hours?\n2.8K\n376\n18\n22\nlaughingwildllama\n1d\nThere is no such thing as “dumb tech question”. But wow….\n1.6K\n8\n6\neternally_even_evan\nCFB Threads\n1d\nIf you’re not gonna be a blue blood program, you don’t have to care about the “prestige” of college football and are therefore able to have a little fun, a little whimsy, a little silly.\nClemson thinks they’re a blue blood program. Oklahoma State knows it’s not. Guess who won, looked good doing it, and had way more fun?\nessentiallyebonee\nCFB Threads\n1d\nHere’s the Pop-Tarts Snackrifice for those who are looking for it! 🙌🏾 🔥\nIt would’ve been cool if this had been included on the regular ESPN broadcast as well. ☕️😉\nespn\n1.5K\n47\n69\n105\n340\n7\n7\n3\njaseidl\n1d\nThis! Oklahoma State had a blast. Their players and fans had so much fun. Their mascot leaned into the whimsy all week. I didn't even know they were playing Clemson in this bowl until two days ago. Whimsy and sprinkles are for WINNERS.\n338\n3\n2\nw.wooody\n20h\n受不了了 来AI痛城了  \nTranslate\n2K\n63\n14\n148\nmilesabovetech\n15h\nAs a creator, at what point did you realize you made it?\n328\n137\n5\n4\nedgarwilliams49\n1h\nThe morning sky at St. John’s, Newfoundland, Canada on New Year’s Eve 2026.  \nTranslate\n37\n1\n2\nfeliciaters\n7h\nCame for the building, left with a whole experience\n📍Shanghai Greenhouse Expo Park by DMAA  \nTranslate\n3.4K\n15\n199\n844\naqbitchi\n澳門🇲🇴\n11h\n六福同周大福隔籬開間周六福係咩神操作？\n1.7K\n107\n26\n682\nthe_real_bob_douglas\n1h\nWatching the last sunset of 2026.  \nTranslate\nerin_rose_e\n11h\nThe walk around the neighborhood today ❄️💙  \nTranslate\n1.6K\n58\n34\n32\nforbes\n18h\nSpaceX Engineers Caught Secretly Training Grok "
+  },
+  "extensionRuntime": {
+    "available": false,
+    "id": null,
+    "manifest": null
+  },
+  "pageBridge": {
+    "inputClickLooksPatched": false,
+    "inputClickFunctionStart": "function click() { [native code] }",
+    "showPickerLooksPatched": false,
+    "showPickerFunctionStart": "function showPicker() { [native code] }"
+  },
+  "dom": {
+    "visibleDialogs": 1,
+    "visibleEditors": 1,
+    "composerDialogs": 1,
+    "editors": [
+      {
+        "ariaLabel": "Empty text field. Type to compose a new post.",
+        "ariaPlaceholder": "What’s new?",
+        "text": "",
+        "isContentEditable": true,
+        "rect": {
+          "x": 156,
+          "y": 535,
+          "w": 522,
+          "h": 21
+        }
+      }
+    ],
+    "fileInputs": [
+      {
+        "accept": "image/avif,image/jpeg,image/png,image/webp,video/mp4,video/quicktime,video/webm",
+        "multiple": true,
+        "filesCount": 0,
+        "connected": true
+      }
+    ],
+    "visibleNewThreadCandidates": [
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "",
+        "ariaLabel": "New thread",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 19,
+          "y": 1071,
+          "w": 40,
+          "h": 40
+        }
+      }
+    ],
+    "visibleControls": [
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Threads",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/",
+        "rect": {
+          "x": 22,
+          "y": 25,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Threads",
+        "ariaLabel": "",
+        "title": "Threads",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 22,
+          "y": 25,
+          "w": 24,
+          "h": 24
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Home",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/",
+        "rect": {
+          "x": 7,
+          "y": 83,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Home",
+        "ariaLabel": "",
+        "title": "Home",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 92,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Search",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/search",
+        "rect": {
+          "x": 7,
+          "y": 115,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Search",
+        "ariaLabel": "",
+        "title": "Search",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 124,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Notifications",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/activity",
+        "rect": {
+          "x": 7,
+          "y": 147,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Notifications",
+        "ariaLabel": "",
+        "title": "Notifications",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 156,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Profile",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@logicroomxpress",
+        "rect": {
+          "x": 7,
+          "y": 179,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Profile",
+        "ariaLabel": "",
+        "title": "Profile",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 188,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Insights",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/insights/",
+        "rect": {
+          "x": 7,
+          "y": 211,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Insights",
+        "ariaLabel": "",
+        "title": "Insights",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 24,
+          "y": 220,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "",
+        "ariaLabel": "New thread",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 19,
+          "y": 1071,
+          "w": 40,
+          "h": 40
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "For you",
+        "ariaLabel": "Column title",
+        "title": "",
+        "disabled": false,
+        "href": "/for_you",
+        "rect": {
+          "x": 101,
+          "y": 22,
+          "w": 76,
+          "h": 25
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 656,
+          "y": 18,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 664,
+          "y": 26,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "div",
+        "role": "region",
+        "text": "What’s new? Post _sumit.jha 1d Can I ask a DUMB tech question? My phone charger is 65W. My laptop charger is also 65W. S",
+        "ariaLabel": "Column body",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 77,
+          "y": 72,
+          "w": 631,
+          "h": 8446
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@logicroomxpress",
+        "rect": {
+          "x": 102,
+          "y": 96,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "What’s new?",
+        "ariaLabel": "Empty text field. Type to compose a new post.",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 146,
+          "y": 96,
+          "w": 462,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Post",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 616,
+          "y": 96,
+          "w": 67,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 102,
+          "y": 165,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 124,
+          "y": 186,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "Follow",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 127,
+          "y": 189,
+          "w": 10,
+          "h": 10
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "_sumit.jha",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@_sumit.jha",
+        "rect": {
+          "x": 150,
+          "y": 161,
+          "w": 76,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@_sumit.jha/post/DhkYDUwCik1",
+        "rect": {
+          "x": 232,
+          "y": 163,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 5:53 PM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 232,
+          "y": 162,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 235,
+          "y": 163,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 162,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 162,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "2.8K",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 138,
+          "y": 295,
+          "w": 73,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 150,
+          "y": 304,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "376",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 207,
+          "y": 295,
+          "w": 69,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 219,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "18",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 272,
+          "y": 295,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 284,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "22",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 330,
+          "y": 295,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 342,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 387,
+          "y": 295,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 400,
+          "y": 304,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 102,
+          "y": 343,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 124,
+          "y": 364,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "Follow",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 127,
+          "y": 367,
+          "w": 10,
+          "h": 10
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "laughingwildllama",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@laughingwildllama",
+        "rect": {
+          "x": 150,
+          "y": 339,
+          "w": 139,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@laughingwildllama/post/DhkmCSKkt7x",
+        "rect": {
+          "x": 295,
+          "y": 341,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 7:55 PM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 295,
+          "y": 340,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 298,
+          "y": 341,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 340,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 340,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "1.6K",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 138,
+          "y": 390,
+          "w": 73,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 150,
+          "y": 399,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "8",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 207,
+          "y": 390,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 219,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 257,
+          "y": 390,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 270,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "6",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 297,
+          "y": 390,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 309,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 347,
+          "y": 390,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 360,
+          "y": 399,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 102,
+          "y": 451,
+          "w": 36,
+          "h": 36
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 124,
+          "y": 472,
+          "w": 16,
+          "h": 16
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Follow",
+        "ariaLabel": "",
+        "title": "Follow",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 127,
+          "y": 475,
+          "w": 10,
+          "h": 10
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "eternally_even_evan",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@eternally_even_evan",
+        "rect": {
+          "x": 150,
+          "y": 447,
+          "w": 151,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "CFB Threads",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/search?q=cfbthreads&serp_type=tags&tag_id=18401009929013813",
+        "rect": {
+          "x": 323,
+          "y": 447,
+          "w": 109,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@eternally_even_evan/post/Dhkqhv1luOQ",
+        "rect": {
+          "x": 438,
+          "y": 449,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 8:34 PM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 438,
+          "y": 448,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 441,
+          "y": 449,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 448,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "More",
+        "ariaLabel": "",
+        "title": "More",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 663,
+          "y": 448,
+          "w": 20,
+          "h": 20
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee",
+        "rect": {
+          "x": 167,
+          "y": 616,
+          "w": 22,
+          "h": 22
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "essentiallyebonee",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee",
+        "rect": {
+          "x": 197,
+          "y": 616,
+          "w": 134,
+          "h": 21
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Verified",
+        "ariaLabel": "",
+        "title": "Verified",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 335,
+          "y": 621,
+          "w": 12,
+          "h": 12
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "CFB Threads",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/search?q=cfbthreads&serp_type=tags&tag_id=18401009929013813",
+        "rect": {
+          "x": 369,
+          "y": 616,
+          "w": 109,
+          "h": 21
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee/post/DhjqNS9nt7T",
+        "rect": {
+          "x": 485,
+          "y": 617,
+          "w": 24,
+          "h": 19
+        }
+      },
+      {
+        "tag": "time",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "",
+        "title": "Wednesday, December 30, 2026 at 11:12 AM",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 485,
+          "y": 616,
+          "w": 24,
+          "h": 21
+        }
+      },
+      {
+        "tag": "abbr",
+        "role": "",
+        "text": "1d",
+        "ariaLabel": "a day ago",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 488,
+          "y": 617,
+          "w": 18,
+          "h": 19
+        }
+      },
+      {
+        "tag": "a",
+        "role": "link",
+        "text": "Here’s the Pop-Tarts Snackrifice for those who are looking for it! 🙌🏾 🔥 It would’ve been cool if this had been includ",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "/@essentiallyebonee/post/DhjqNS9nt7T",
+        "rect": {
+          "x": 167,
+          "y": 642,
+          "w": 499,
+          "h": 94
+        }
+      },
+      {
+        "tag": "div",
+        "role": "group",
+        "text": "Audio is muted",
+        "ariaLabel": "Video player",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 167,
+          "y": 744,
+          "w": 344,
+          "h": 430
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Audio is muted",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 451,
+          "y": 1114,
+          "w": 60,
+          "h": 60
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Audio is muted",
+        "ariaLabel": "",
+        "title": "Audio is muted",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 475,
+          "y": 1138,
+          "w": 12,
+          "h": 12
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Instagram logo",
+        "ariaLabel": "",
+        "title": "Instagram logo",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 179,
+          "y": 757,
+          "w": 14,
+          "h": 14
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "1.5K",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 155,
+          "y": 1178,
+          "w": 73,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 167,
+          "y": 1186,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "47",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 224,
+          "y": 1178,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 236,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "69",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 282,
+          "y": 1178,
+          "w": 61,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 294,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "105",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 339,
+          "y": 1178,
+          "w": 69,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 351,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 404,
+          "y": 1178,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 417,
+          "y": 1187,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "340",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 138,
+          "y": 1225,
+          "w": 70,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Like",
+        "ariaLabel": "",
+        "title": "Like",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 150,
+          "y": 1233,
+          "w": 19,
+          "h": 19
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "7",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 204,
+          "y": 1225,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Reply",
+        "ariaLabel": "",
+        "title": "Reply",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 216,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "7",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 253,
+          "y": 1225,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Repost",
+        "ariaLabel": "",
+        "title": "Repost",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 265,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "3",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 303,
+          "y": 1225,
+          "w": 54,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Share",
+        "ariaLabel": "",
+        "title": "Share",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 315,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      },
+      {
+        "tag": "div",
+        "role": "button",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 352,
+          "y": 1225,
+          "w": 44,
+          "h": 36
+        }
+      },
+      {
+        "tag": "svg",
+        "role": "img",
+        "text": "Save",
+        "ariaLabel": "",
+        "title": "Save",
+        "disabled": false,
+        "href": "",
+        "rect": {
+          "x": 365,
+          "y": 1234,
+          "w": 18,
+          "h": 18
+        }
+      }
+    ]
+  },
+  "resources": [],
+  "note": "只读取页面 DOM、运行环境和函数特征，不执行页面操作。"
+}
+
+
+
+
+
+
