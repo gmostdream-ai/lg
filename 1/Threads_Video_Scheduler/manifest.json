@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Threads 视频批量预约助手 (LogicRoomX)",
+  "version": "1.0.1",
+  "description": "读取 threads排期 与 tiktok视频描述，向 Threads 上传视频并批量预约；只写回 threads发布状态。",
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "storage",
+    "clipboardWrite",
+    "debugger"
+  ],
+  "host_permissions": [
+    "https://www.threads.com/*",
+    "https://threads.com/*"
+  ],
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "action": {
+    "default_title": "Threads 视频批量预约助手"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.threads.com/*",
+        "https://threads.com/*"
+      ],
+      "js": [
+        "page_bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://www.threads.com/*",
+        "https://threads.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "world": "ISOLATED"
+    }
+  ],
+  "message_serialization": "structured_clone"
+}

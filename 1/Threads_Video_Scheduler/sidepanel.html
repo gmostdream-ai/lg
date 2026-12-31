@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Threads 视频预约助手</title>
+  <style>
+    *{box-sizing:border-box}
+    body{font-family:Segoe UI,Arial,sans-serif;margin:0;padding:10px;background:#f6f8fa;color:#202124;font-size:12px}
+    .box{background:#fff;border:1px solid #e1e4e8;border-radius:7px;padding:9px 10px;margin-bottom:8px}
+    .notice{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af;border-radius:6px;padding:9px 10px;margin-bottom:8px;line-height:1.55}
+    .warning{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:6px;padding:8px 10px;margin-bottom:8px;line-height:1.5}
+    .row{display:flex;align-items:center;gap:7px;margin-bottom:7px}.row:last-child{margin-bottom:0}
+    .btn{width:100%;padding:8px 10px;border:0;border-radius:5px;background:#1877f2;color:white;font-weight:700;cursor:pointer;font-size:12px;margin-bottom:6px}
+    .btn:last-child{margin-bottom:0}.btn:disabled{background:#c7cbd1;color:#555;cursor:not-allowed}.blue{background:#0879bd}.gray{background:#6b7280}.green{background:#16864b}.warn{background:#a16207}
+    .status{color:#555;line-height:1.5;word-break:break-all}
+    .item{background:#fff;border:1px solid #e5e7eb;border-left:4px solid #f59e0b;border-radius:5px;padding:7px 9px;margin-bottom:6px;white-space:pre-wrap}.item.done{border-left-color:#16a34a;background:#f0fdf4}
+    .item-title{font-weight:700;margin-bottom:3px}.item-meta{font-size:11px;color:#666;line-height:1.45;word-break:break-word}
+    .log{background:#111827;color:#e5e7eb;border-radius:6px;padding:8px;font:11px Consolas,monospace;max-height:330px;overflow:auto;white-space:pre-wrap;word-break:break-word}
+    .hidden{display:none!important}input[type=number]{width:66px;padding:5px;border:1px solid #cbd5e1;border-radius:4px;font-size:12px}code{font-family:Consolas,monospace}
+  </style>
+</head>
+<body>
+  <div class="notice">
+    <b>Threads 视频批量预约助手 v1.0.0</b><br>
+    读取 <code>threads排期</code>、<code>tiktok视频描述</code>；上传同一主题目录中的 MP4，不使用自定义封面；成功后只写入 <code>threads发布状态</code>。文字采用系统剪贴板 + 浏览器级真实点击/Ctrl+V。
+  </div>
+  <div class="warning">
+    视频附件出现后不检测上传百分比或“上传完成”状态。选定日期和时间后等待 15 秒，再尝试预约；Threads 的预约按钮如果仍处于禁用状态，会继续等它可点击。检测到预约成功提示并写回 CSV 后，再等 15 秒才处理下一条。最终点击后若结果不确定，会停止整批，绝不自动重复提交。
+  </div>
+  <div class="box">
+    <button class="btn" id="pickCsvBtn">1. 选择 videos_master.csv</button>
+    <div class="status" id="csvInfo">未选择 CSV</div>
+  </div>
+  <div class="box">
+    <button class="btn blue" id="pickDirBtn">2. 选择主题素材上级目录</button>
+    <div class="status" id="dirInfo">未授权素材目录</div>
+  </div>
+  <div class="box">
+    <div class="row"><span>本次处理：</span><input type="number" id="maxVideosInput" min="1" max="10" value="1" step="1"><button class="btn blue" id="loadBatchBtn" style="margin:0;flex:1" disabled>检查本批待预约</button></div>
+    <button class="btn" id="runBtn" disabled>▶ 开始自动预约</button>
+    <button class="btn warn hidden" id="pauseBtn">⏸ 当前任务完成后暂停</button>
+    <button class="btn gray" id="reloadBtn" disabled>↻ 重新检查</button>
+  </div>
+  <div class="box hidden" id="manualBox">
+    <b>需要人工核验</b>
+    <div class="status" id="manualText" style="margin:7px 0"></div>
+    <button class="btn green" id="confirmSuccessBtn">我已在 Threads Drafts 中确认预约成功，写回 CSV</button>
+    <button class="btn gray" id="keepPendingBtn">未能确认，保持未排期并停止</button>
+  </div>
+  <div class="status" id="listHeader" style="margin:4px 2px 7px">尚未加载任务</div>
+  <div id="queueList"></div>
+  <div class="box">
+    <div class="row" style="justify-content:space-between"><b>运行日志</b><button class="btn blue" id="copyLogBtn" style="width:auto;margin:0;padding:5px 8px">复制日志</button></div>
+    <div class="log" id="logBox">等待操作...</div>
+  </div>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
